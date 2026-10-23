@@ -123,6 +123,7 @@ See: [Wiki](https://github.com/Lamtea/dotfiles/wiki/neovim#hello-world)
 - android-udev
 - aspnet-runtime
 - aspnet-targeting-pack
+- azcopy
 - azure-cli
 - bemenu
 - certbot
