@@ -195,8 +195,6 @@ See: [Wiki](https://github.com/Lamtea/dotfiles/wiki/neovim#hello-world)
 ### AUR
 
 - android-apktool
-- azcopy
-- azure-functions-core-tools
 - bashdb
 - codelldb
 - debtap
@@ -220,6 +218,7 @@ See: [Wiki](https://github.com/Lamtea/dotfiles/wiki/neovim#hello-world)
 - mise
   - actionlint
   - ast-grep
+  - azure-functions-core-tools
   - bat
   - biome
   - buf

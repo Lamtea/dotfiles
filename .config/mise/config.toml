@@ -2,6 +2,7 @@
 [tools]
 actionlint                                 = "latest"
 ast-grep                                   = "latest"
+azure-functions-core-tools                 = "latest"
 bat                                        = "latest"
 biome                                      = "latest"
 buf                                        = "latest"
