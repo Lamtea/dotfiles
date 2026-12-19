@@ -1,6 +1,6 @@
 #:schema = "https://raw.githubusercontent.com/mise-app/mise/main/schemas/config.schema.json"
 [tools]
-actionlint                                 = "latest"
+arbitre                                    = "latest"
 ast-grep                                   = "latest"
 azure-functions-core-tools                 = "latest"
 bat                                        = "latest"

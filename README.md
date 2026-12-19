@@ -217,7 +217,7 @@ See: [Wiki](https://github.com/Lamtea/dotfiles/wiki/neovim#hello-world)
       - apply-refact
     - fourmolu
 - mise
-  - actionlint
+  - arbitre
   - ast-grep
   - azure-functions-core-tools
   - bat
